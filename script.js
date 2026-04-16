@@ -1,20 +1,25 @@
 
 const projetos = [
   {
-    nome: "Katu Variedades",
-    descricao: "E-commerce para venda de produtos diversos, com foco em usabilidade e design moderno.",
+    nome: "Plataforma de Acompanhamento Escolar",
+    descricao: "Sistema para monitorar o desempenho dos alunos, com relatórios individuais, registro de atividades e evolução pedagógica.",
     link: "#"
   },
   {
-    nome: "Sistema de Registro Clínico",
-    descricao: "Sistema web para registro rápido e organizado de informações clínicas.",
+    nome: "Agenda Digital do Educador",
+    descricao: "Aplicação para organização de tarefas pedagógicas, planejamento de aulas e acompanhamento de compromissos escolares.",
     link: "#"
   },
   {
-    nome: "Sistema de Vigilância de Sanitárias",
-    descricao: "Aplicação para monitoramento e controle de condições sanitárias em ambientes hospitalares.",
+    nome: "Sistema de Intervenção Pedagógica",
+    descricao: "Ferramenta para registrar dificuldades de aprendizagem e aplicar planos de intervenção personalizados para cada aluno.",
     link: "#"
   },
+  {
+    nome: "Portal de Comunicação Escola-Família",
+    descricao: "Plataforma que facilita a comunicação entre professores, equipe pedagógica e responsáveis, com envio de avisos e relatórios.",
+    link: "#"
+  }
 
 ];
 
